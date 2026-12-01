@@ -1,6 +1,6 @@
 {
   "session_date": "2026-11-30",
-  "generated_at_utc": "2026-12-01T09:56:36+00:00",
+  "generated_at_utc": "2026-12-01T10:56:34+00:00",
   "price_source": "Yahoo Finance via yfinance (unofficial; unadjusted closes)",
   "equities": {
     "SPY": {
@@ -326,11 +326,9 @@
   "missing_symbols": [],
   "movers": {
     "universe_size": 518,
-    "priced": 517,
-    "missing_tickers": [
-      "SNDK"
-    ],
-    "advancers": 195,
+    "priced": 518,
+    "missing_tickers": [],
+    "advancers": 196,
     "decliners": 321,
     "gainers": [
       {
