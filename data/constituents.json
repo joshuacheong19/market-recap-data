@@ -57,14 +57,6 @@
    "Nasdaq 100"
   ]
  },
- "AES": {
-  "company": "AES Corporation",
-  "sector": "Utilities",
-  "industry": "Independent Power Producers & Energy Traders",
-  "indices": [
-   "S&P 500"
-  ]
- },
  "AFL": {
   "company": "Aflac",
   "sector": "Financials",
@@ -507,14 +499,6 @@
   "company": "Best Buy",
   "sector": "Consumer Discretionary",
   "industry": "Computer & Electronics Retail",
-  "indices": [
-   "S&P 500"
-  ]
- },
- "TECH": {
-  "company": "Bio-Techne",
-  "sector": "Health Care",
-  "industry": "Life Sciences Tools & Services",
   "indices": [
    "S&P 500"
   ]
@@ -3221,6 +3205,14 @@
    "S&P 500"
   ]
  },
+ "RKT": {
+  "company": "Rocket Companies",
+  "sector": "Financials",
+  "industry": "Commercial & Residential Mortgage Finance",
+  "indices": [
+   "S&P 500"
+  ]
+ },
  "ROK": {
   "company": "Rockwell Automation",
   "sector": "Industrials",
@@ -3333,6 +3325,14 @@
   "company": "ServiceNow",
   "sector": "Information Technology",
   "industry": "Systems Software",
+  "indices": [
+   "S&P 500"
+  ]
+ },
+ "SN": {
+  "company": "SharkNinja",
+  "sector": "Consumer Discretionary",
+  "industry": "Household Appliances",
   "indices": [
    "S&P 500"
   ]
