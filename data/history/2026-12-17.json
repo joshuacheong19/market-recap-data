@@ -1,6 +1,6 @@
 {
   "session_date": "2026-12-17",
-  "generated_at_utc": "2026-12-18T00:35:14+00:00",
+  "generated_at_utc": "2026-12-19T01:18:24+00:00",
   "price_source": "Yahoo Finance via yfinance (unofficial; unadjusted closes)",
   "equities": {
     "SPY": {
@@ -136,194 +136,192 @@
       "name": "COMEX gold",
       "symbol": "GC=F",
       "unit": "USD/oz",
-      "close": 3707.3999,
+      "close": 3734.6001,
       "previous_close": 3638.8,
       "previous_date": "2026-12-16",
-      "change_pct": 1.89
+      "change_pct": 2.63
     },
     {
       "group": "Precious metals",
       "name": "COMEX silver",
       "symbol": "SI=F",
       "unit": "USD/oz",
-      "close": 43.405,
+      "close": 43.322,
       "previous_close": 41.381,
       "previous_date": "2026-12-16",
-      "change_pct": 4.89
+      "change_pct": 4.69
     },
     {
       "group": "Precious metals",
       "name": "NYMEX platinum",
       "symbol": "PL=F",
       "unit": "USD/oz",
-      "close": 1310.5,
+      "close": 1319.8,
       "previous_close": 1258.8,
       "previous_date": "2026-12-16",
-      "change_pct": 4.11
+      "change_pct": 4.85
     },
     {
       "group": "Precious metals",
       "name": "NYMEX palladium",
       "symbol": "PA=F",
       "unit": "USD/oz",
-      "close": 919.0,
+      "close": 913.2,
       "previous_close": 855.7,
       "previous_date": "2026-12-16",
-      "change_pct": 7.4
+      "change_pct": 6.72
     },
     {
       "group": "Base metals",
       "name": "COMEX copper",
       "symbol": "HG=F",
       "unit": "USD/lb",
-      "close": 5.476,
+      "close": 5.4115,
       "previous_close": 5.2225,
       "previous_date": "2026-12-16",
-      "change_pct": 4.85
+      "change_pct": 3.62
     },
     {
       "group": "Base metals",
       "name": "COMEX aluminium",
       "symbol": "ALI=F",
       "unit": "USD/t",
-      "close": 2816.25,
+      "close": 2922.75,
       "previous_close": 2899.5,
       "previous_date": "2026-12-16",
-      "change_pct": -2.87
+      "change_pct": 0.8
+    },
+    {
+      "group": "Ferrous",
+      "name": "SGX/CME iron ore 62% Fe",
+      "symbol": "TIO=F",
+      "unit": "USD/t",
+      "close": 89.62,
+      "previous_close": 89.55,
+      "previous_date": "2026-12-16",
+      "change_pct": 0.08
     },
     {
       "group": "Ferrous",
       "name": "CME US Midwest HRC",
       "symbol": "HRC=F",
       "unit": "USD/short ton",
-      "close": 1453.0,
+      "close": 1414.0,
       "previous_close": 1415.0,
       "previous_date": "2026-12-16",
-      "change_pct": 2.69
+      "change_pct": -0.07
     },
     {
       "group": "Agriculture",
       "name": "CBOT wheat",
       "symbol": "ZW=F",
       "unit": "US cents/bu",
-      "close": 551.25,
+      "close": 552.5,
       "previous_close": 546.25,
       "previous_date": "2026-12-16",
-      "change_pct": 0.92
+      "change_pct": 1.14
     },
     {
       "group": "Agriculture",
       "name": "CBOT corn",
       "symbol": "ZC=F",
       "unit": "US cents/bu",
-      "close": 441.0,
+      "close": 441.5,
       "previous_close": 437.75,
       "previous_date": "2026-12-16",
-      "change_pct": 0.74
+      "change_pct": 0.86
     },
     {
       "group": "Agriculture",
       "name": "CBOT soybeans",
       "symbol": "ZS=F",
       "unit": "US cents/bu",
-      "close": 1257.5,
+      "close": 1259.5,
       "previous_close": 1242.0,
       "previous_date": "2026-12-16",
-      "change_pct": 1.25
+      "change_pct": 1.41
     },
     {
       "group": "Softs",
       "name": "ICE coffee",
       "symbol": "KC=F",
       "unit": "US cents/lb",
-      "close": 282.6,
+      "close": 289.1,
       "previous_close": 281.0,
       "previous_date": "2026-12-16",
-      "change_pct": 0.57
-    },
-    {
-      "group": "Softs",
-      "name": "ICE cocoa",
-      "symbol": "CC=F",
-      "unit": "USD/t",
-      "close": 5420.0,
-      "previous_close": 5195.0,
-      "previous_date": "2026-12-16",
-      "change_pct": 4.33
+      "change_pct": 2.88
     },
     {
       "group": "Softs",
       "name": "ICE sugar",
       "symbol": "SB=F",
       "unit": "US cents/lb",
-      "close": 17.86,
+      "close": 17.76,
       "previous_close": 17.55,
       "previous_date": "2026-12-16",
-      "change_pct": 1.77
+      "change_pct": 1.2
     },
     {
       "group": "Softs",
       "name": "ICE cotton",
       "symbol": "CT=F",
       "unit": "US cents/lb",
-      "close": 89.74,
+      "close": 89.65,
       "previous_close": 89.38,
       "previous_date": "2026-12-16",
-      "change_pct": 0.4
+      "change_pct": 0.3
     },
     {
       "group": "Softs",
       "name": "ICE orange juice",
       "symbol": "OJ=F",
       "unit": "US cents/lb",
-      "close": 119.45,
+      "close": 123.65,
       "previous_close": 118.25,
       "previous_date": "2026-12-16",
-      "change_pct": 1.01
+      "change_pct": 4.57
     },
     {
       "group": "Energy",
       "name": "NYMEX WTI",
       "symbol": "CL=F",
       "unit": "USD/bbl",
-      "close": 80.52,
+      "close": 81.51,
       "previous_close": 78.34,
       "previous_date": "2026-12-16",
-      "change_pct": 2.78
+      "change_pct": 4.05
     },
     {
       "group": "Energy",
       "name": "ICE Brent",
       "symbol": "BZ=F",
       "unit": "USD/bbl",
-      "close": 87.29,
+      "close": 89.66,
       "previous_close": 86.18,
       "previous_date": "2026-12-16",
-      "change_pct": 1.29
+      "change_pct": 4.04
     },
     {
       "group": "Energy",
       "name": "NYMEX natural gas",
       "symbol": "NG=F",
       "unit": "USD/MMBtu",
-      "close": 3.632,
+      "close": 3.607,
       "previous_close": 3.897,
       "previous_date": "2026-12-16",
-      "change_pct": -6.8
+      "change_pct": -7.44
     }
   ],
   "commodity_note": "Close is Yahoo's latest price when this file was generated, which can differ from the official settlement. Treat as indicative: use reported settlements where available. Thin contracts can be stale.",
   "missing_symbols": [
-    "SGX/CME iron ore 62% Fe"
+    "ICE cocoa"
   ],
   "movers": {
     "universe_size": 518,
-    "priced": 517,
-    "missing_tickers": [
-      "MAS"
-    ],
+    "priced": 518,
+    "missing_tickers": [],
     "advancers": 425,
-    "decliners": 91,
+    "decliners": 92,
     "gainers": [
       {
         "ticker": "ALAB",
