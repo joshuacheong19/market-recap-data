@@ -1176,8 +1176,7 @@
   "sector": "Health Care",
   "industry": "Health Care Equipment",
   "indices": [
-   "S&P 500",
-   "Nasdaq 100"
+   "S&P 500"
   ]
  },
  "FANG": {
@@ -1751,7 +1750,8 @@
   "sector": "Consumer Discretionary",
   "industry": "Automobile Manufacturers",
   "indices": [
-   "S&P 500"
+   "S&P 500",
+   "Nasdaq 100"
   ]
  },
  "GPC": {
@@ -1872,7 +1872,8 @@
   "sector": "Consumer Discretionary",
   "industry": "Hotels, Resorts & Cruise Lines",
   "indices": [
-   "S&P 500"
+   "S&P 500",
+   "Nasdaq 100"
   ]
  },
  "HD": {
@@ -2207,7 +2208,8 @@
   "sector": "Consumer Staples",
   "industry": "Household Products",
   "indices": [
-   "S&P 500"
+   "S&P 500",
+   "Nasdaq 100"
   ]
  },
  "KIM": {
@@ -2534,8 +2536,7 @@
   "sector": "Information Technology",
   "industry": "Semiconductors",
   "indices": [
-   "S&P 500",
-   "Nasdaq 100"
+   "S&P 500"
   ]
  },
  "MU": {
@@ -2825,8 +2826,7 @@
   "sector": "Industrials",
   "industry": "Cargo Ground Transportation",
   "indices": [
-   "S&P 500",
-   "Nasdaq 100"
+   "S&P 500"
   ]
  },
  "OMC": {
@@ -4109,10 +4109,10 @@
    "S&P 500"
   ]
  },
- "ALNY": {
-  "company": "Alnylam Pharmaceuticals",
-  "sector": "Health Care",
-  "industry": "Biotechnology",
+ "ANT": {
+  "company": "Anthropic",
+  "sector": "Technology",
+  "industry": "Software",
   "indices": [
    "Nasdaq 100"
   ]
@@ -4149,18 +4149,18 @@
    "Nasdaq 100"
   ]
  },
- "CRWV": {
-  "company": "CoreWeave",
-  "sector": "Technology",
-  "industry": "Computer Services",
-  "indices": [
-   "Nasdaq 100"
-  ]
- },
  "FER": {
   "company": "Ferrovial",
   "sector": "Industrials",
   "industry": "Military, Government, Technical",
+  "indices": [
+   "Nasdaq 100"
+  ]
+ },
+ "MDLN": {
+  "company": "Medline Inc.",
+  "sector": "Health Care",
+  "industry": "Medical Equipment",
   "indices": [
    "Nasdaq 100"
   ]
