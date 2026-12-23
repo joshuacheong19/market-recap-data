@@ -106,14 +106,6 @@
    "S&P 500"
   ]
  },
- "ARE": {
-  "company": "Alexandria Real Estate Equities",
-  "sector": "Real Estate",
-  "industry": "Office REITs",
-  "indices": [
-   "S&P 500"
-  ]
- },
  "ALGN": {
   "company": "Align Technology",
   "sector": "Health Care",
@@ -790,6 +782,14 @@
   "company": "Charter Communications",
   "sector": "Communication Services",
   "industry": "Cable & Satellite",
+  "indices": [
+   "S&P 500"
+  ]
+ },
+ "LNG": {
+  "company": "Cheniere Energy",
+  "sector": "Energy",
+  "industry": "Oil & Gas Storage & Transportation",
   "indices": [
    "S&P 500"
   ]
@@ -2617,14 +2617,6 @@
    "S&P 500"
   ]
  },
- "MOS": {
-  "company": "Mosaic Company (The)",
-  "sector": "Materials",
-  "industry": "Fertilizers & Agricultural Chemicals",
-  "indices": [
-   "S&P 500"
-  ]
- },
  "MSI": {
   "company": "Motorola Solutions",
   "sector": "Information Technology",
@@ -3217,6 +3209,14 @@
   "company": "Rockwell Automation",
   "sector": "Industrials",
   "industry": "Electrical Components & Equipment",
+  "indices": [
+   "S&P 500"
+  ]
+ },
+ "ROIV": {
+  "company": "Roivant Sciences",
+  "sector": "Health Care",
+  "industry": "Biotechnology",
   "indices": [
    "S&P 500"
   ]
