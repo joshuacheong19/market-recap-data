@@ -1,6 +1,6 @@
 {
   "session_date": "2026-12-24",
-  "generated_at_utc": "2026-12-24T22:15:42+00:00",
+  "generated_at_utc": "2026-12-25T02:35:13+00:00",
   "price_source": "Yahoo Finance via yfinance (unofficial; unadjusted closes)",
   "equities": {
     "SPY": {
@@ -193,6 +193,16 @@
     },
     {
       "group": "Ferrous",
+      "name": "SGX/CME iron ore 62% Fe",
+      "symbol": "TIO=F",
+      "unit": "USD/t",
+      "close": 88.81,
+      "previous_close": 88.89,
+      "previous_date": "2026-12-23",
+      "change_pct": -0.09
+    },
+    {
+      "group": "Ferrous",
       "name": "CME US Midwest HRC",
       "symbol": "HRC=F",
       "unit": "USD/short ton",
@@ -304,7 +314,6 @@
   ],
   "commodity_note": "Close is Yahoo's latest price when this file was generated, which can differ from the official settlement. Treat as indicative: use reported settlements where available. Thin contracts can be stale.",
   "missing_symbols": [
-    "SGX/CME iron ore 62% Fe",
     "ICE cocoa"
   ],
   "movers": {
