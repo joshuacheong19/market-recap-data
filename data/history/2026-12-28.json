@@ -1,6 +1,6 @@
 {
   "session_date": "2026-12-28",
-  "generated_at_utc": "2026-12-29T04:13:46+00:00",
+  "generated_at_utc": "2026-12-30T01:52:51+00:00",
   "price_source": "Yahoo Finance via yfinance (unofficial; unadjusted closes)",
   "equities": {
     "SPY": {
@@ -136,60 +136,60 @@
       "name": "COMEX gold",
       "symbol": "GC=F",
       "unit": "USD/oz",
-      "close": 3623.0,
+      "close": 3603.1001,
       "previous_close": 3646.7,
       "previous_date": "2026-12-24",
-      "change_pct": -0.65
+      "change_pct": -1.2
     },
     {
       "group": "Precious metals",
       "name": "COMEX silver",
       "symbol": "SI=F",
       "unit": "USD/oz",
-      "close": 42.565,
+      "close": 41.553,
       "previous_close": 42.424,
       "previous_date": "2026-12-24",
-      "change_pct": 0.33
+      "change_pct": -2.05
     },
     {
       "group": "Precious metals",
       "name": "NYMEX platinum",
       "symbol": "PL=F",
       "unit": "USD/oz",
-      "close": 1402.7,
+      "close": 1367.5,
       "previous_close": 1378.9,
       "previous_date": "2026-12-24",
-      "change_pct": 1.73
+      "change_pct": -0.83
     },
     {
       "group": "Precious metals",
       "name": "NYMEX palladium",
       "symbol": "PA=F",
       "unit": "USD/oz",
-      "close": 937.0,
+      "close": 910.5,
       "previous_close": 920.6,
       "previous_date": "2026-12-24",
-      "change_pct": 1.78
+      "change_pct": -1.1
     },
     {
       "group": "Base metals",
       "name": "COMEX copper",
       "symbol": "HG=F",
       "unit": "USD/lb",
-      "close": 5.484,
+      "close": 5.395,
       "previous_close": 5.455,
       "previous_date": "2026-12-24",
-      "change_pct": 0.53
+      "change_pct": -1.1
     },
     {
       "group": "Base metals",
       "name": "COMEX aluminium",
       "symbol": "ALI=F",
       "unit": "USD/t",
-      "close": 2587.75,
+      "close": 2655.75,
       "previous_close": 2735.5,
       "previous_date": "2026-12-24",
-      "change_pct": -5.4
+      "change_pct": -2.92
     },
     {
       "group": "Ferrous",
@@ -206,30 +206,30 @@
       "name": "CME US Midwest HRC",
       "symbol": "HRC=F",
       "unit": "USD/short ton",
-      "close": 1497.0,
+      "close": 1421.0,
       "previous_close": 1421.0,
       "previous_date": "2026-12-24",
-      "change_pct": 5.35
+      "change_pct": 0.0
     },
     {
       "group": "Agriculture",
       "name": "CBOT wheat",
       "symbol": "ZW=F",
       "unit": "US cents/bu",
-      "close": 540.25,
+      "close": 538.0,
       "previous_close": 550.25,
       "previous_date": "2026-12-24",
-      "change_pct": -1.82
+      "change_pct": -2.23
     },
     {
       "group": "Agriculture",
       "name": "CBOT corn",
       "symbol": "ZC=F",
       "unit": "US cents/bu",
-      "close": 440.25,
+      "close": 437.5,
       "previous_close": 445.75,
       "previous_date": "2026-12-24",
-      "change_pct": -1.23
+      "change_pct": -1.85
     },
     {
       "group": "Agriculture",
@@ -246,10 +246,10 @@
       "name": "ICE coffee",
       "symbol": "KC=F",
       "unit": "US cents/lb",
-      "close": 287.6,
+      "close": 287.8,
       "previous_close": 293.15,
       "previous_date": "2026-12-24",
-      "change_pct": -1.89
+      "change_pct": -1.83
     },
     {
       "group": "Softs",
@@ -276,40 +276,40 @@
       "name": "ICE orange juice",
       "symbol": "OJ=F",
       "unit": "US cents/lb",
-      "close": 122.85,
+      "close": 129.75,
       "previous_close": 128.0,
       "previous_date": "2026-12-24",
-      "change_pct": -4.02
+      "change_pct": 1.37
     },
     {
       "group": "Energy",
       "name": "NYMEX WTI",
       "symbol": "CL=F",
       "unit": "USD/bbl",
-      "close": 80.9,
+      "close": 79.89,
       "previous_close": 80.93,
       "previous_date": "2026-12-24",
-      "change_pct": -0.04
+      "change_pct": -1.29
     },
     {
       "group": "Energy",
       "name": "ICE Brent",
       "symbol": "BZ=F",
       "unit": "USD/bbl",
-      "close": 89.08,
+      "close": 90.15,
       "previous_close": 90.8,
       "previous_date": "2026-12-24",
-      "change_pct": -1.89
+      "change_pct": -0.72
     },
     {
       "group": "Energy",
       "name": "NYMEX natural gas",
       "symbol": "NG=F",
       "unit": "USD/MMBtu",
-      "close": 2.729,
+      "close": 2.987,
       "previous_close": 3.444,
       "previous_date": "2026-12-24",
-      "change_pct": -20.76
+      "change_pct": -13.27
     }
   ],
   "commodity_note": "Close is Yahoo's latest price when this file was generated, which can differ from the official settlement. Treat as indicative: use reported settlements where available. Thin contracts can be stale.",
