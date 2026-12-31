@@ -1,133 +1,133 @@
 {
-  "session_date": "2026-12-30",
-  "generated_at_utc": "2026-12-30T22:15:47+00:00",
+  "session_date": "2026-12-29",
+  "generated_at_utc": "2026-12-31T01:43:38+00:00",
   "price_source": "Yahoo Finance via yfinance (unofficial; unadjusted closes)",
   "equities": {
     "SPY": {
-      "close": 729.61,
-      "previous_close": 736.27,
-      "previous_date": "2026-12-29",
-      "change_pct": -0.9
+      "close": 736.27,
+      "previous_close": 738.58,
+      "previous_date": "2026-12-28",
+      "change_pct": -0.31
     },
     "DJI": {
-      "close": 49962.5117,
-      "previous_close": 50455.9414,
-      "previous_date": "2026-12-29",
-      "change_pct": -0.98
+      "close": 50455.9414,
+      "previous_close": 50481.9219,
+      "previous_date": "2026-12-28",
+      "change_pct": -0.05
     },
     "QQQ": {
-      "close": 669.63,
-      "previous_close": 674.72,
-      "previous_date": "2026-12-29",
-      "change_pct": -0.75
+      "close": 674.72,
+      "previous_close": 678.67,
+      "previous_date": "2026-12-28",
+      "change_pct": -0.58
     },
     "RSP": {
-      "close": 215.38,
-      "previous_close": 217.38,
-      "previous_date": "2026-12-29",
-      "change_pct": -0.92
+      "close": 217.38,
+      "previous_close": 217.72,
+      "previous_date": "2026-12-28",
+      "change_pct": -0.16
     },
     "VIX": {
-      "close": 16.82,
-      "previous_close": 15.55,
-      "previous_date": "2026-12-29",
-      "change_pct": 8.17
+      "close": 15.55,
+      "previous_close": 15.43,
+      "previous_date": "2026-12-28",
+      "change_pct": 0.78
     },
     "VVIX": {
-      "close": 85.18,
-      "previous_close": 81.0,
-      "previous_date": "2026-12-29",
-      "change_pct": 5.16
+      "close": 81.0,
+      "previous_close": 78.61,
+      "previous_date": "2026-12-28",
+      "change_pct": 3.04
     }
   },
   "sectors": [
     {
-      "ticker": "XLV",
-      "description": "Health care (pharma, biotech, medical devices, insurers)",
-      "close": 180.7,
-      "previous_close": 181.71,
-      "previous_date": "2026-12-29",
-      "change_pct": -0.56
-    },
-    {
-      "ticker": "XLY",
-      "description": "Consumer discretionary (retail, autos, travel, restaurants)",
-      "close": 117.68,
-      "previous_close": 118.42,
-      "previous_date": "2026-12-29",
-      "change_pct": -0.62
-    },
-    {
-      "ticker": "XLK",
-      "description": "Technology (software, semiconductors, hardware)",
-      "close": 165.25,
-      "previous_close": 166.3,
-      "previous_date": "2026-12-29",
-      "change_pct": -0.63
-    },
-    {
       "ticker": "XLE",
       "description": "Energy (oil and gas producers, refiners, services)",
-      "close": 62.67,
-      "previous_close": 63.11,
-      "previous_date": "2026-12-29",
-      "change_pct": -0.7
-    },
-    {
-      "ticker": "XLI",
-      "description": "Industrials (aerospace, machinery, transport, construction)",
-      "close": 167.89,
-      "previous_close": 169.13,
-      "previous_date": "2026-12-29",
-      "change_pct": -0.73
-    },
-    {
-      "ticker": "XLF",
-      "description": "Financials (banks, insurers, payments, asset managers)",
-      "close": 55.43,
-      "previous_close": 55.97,
-      "previous_date": "2026-12-29",
-      "change_pct": -0.96
-    },
-    {
-      "ticker": "XLP",
-      "description": "Consumer staples (food, beverages, household goods, grocers)",
-      "close": 88.1,
-      "previous_close": 89.24,
-      "previous_date": "2026-12-29",
-      "change_pct": -1.28
-    },
-    {
-      "ticker": "XLRE",
-      "description": "Real estate (REITs)",
-      "close": 44.29,
-      "previous_close": 44.87,
-      "previous_date": "2026-12-29",
-      "change_pct": -1.29
-    },
-    {
-      "ticker": "XLC",
-      "description": "Communication services (internet platforms, media, telecom)",
-      "close": 114.5,
-      "previous_close": 116.02,
-      "previous_date": "2026-12-29",
-      "change_pct": -1.31
-    },
-    {
-      "ticker": "XLU",
-      "description": "Utilities (electric, gas and water companies)",
-      "close": 43.0,
-      "previous_close": 43.59,
-      "previous_date": "2026-12-29",
-      "change_pct": -1.35
+      "close": 63.11,
+      "previous_close": 62.3,
+      "previous_date": "2026-12-28",
+      "change_pct": 1.3
     },
     {
       "ticker": "XLB",
       "description": "Materials (chemicals, mining, packaging)",
-      "close": 49.13,
-      "previous_close": 49.98,
-      "previous_date": "2026-12-29",
-      "change_pct": -1.7
+      "close": 49.98,
+      "previous_close": 49.87,
+      "previous_date": "2026-12-28",
+      "change_pct": 0.22
+    },
+    {
+      "ticker": "XLV",
+      "description": "Health care (pharma, biotech, medical devices, insurers)",
+      "close": 181.71,
+      "previous_close": 181.35,
+      "previous_date": "2026-12-28",
+      "change_pct": 0.2
+    },
+    {
+      "ticker": "XLF",
+      "description": "Financials (banks, insurers, payments, asset managers)",
+      "close": 55.97,
+      "previous_close": 55.98,
+      "previous_date": "2026-12-28",
+      "change_pct": -0.02
+    },
+    {
+      "ticker": "XLP",
+      "description": "Consumer staples (food, beverages, household goods, grocers)",
+      "close": 89.24,
+      "previous_close": 89.29,
+      "previous_date": "2026-12-28",
+      "change_pct": -0.06
+    },
+    {
+      "ticker": "XLY",
+      "description": "Consumer discretionary (retail, autos, travel, restaurants)",
+      "close": 118.42,
+      "previous_close": 118.51,
+      "previous_date": "2026-12-28",
+      "change_pct": -0.08
+    },
+    {
+      "ticker": "XLU",
+      "description": "Utilities (electric, gas and water companies)",
+      "close": 43.59,
+      "previous_close": 43.63,
+      "previous_date": "2026-12-28",
+      "change_pct": -0.09
+    },
+    {
+      "ticker": "XLI",
+      "description": "Industrials (aerospace, machinery, transport, construction)",
+      "close": 169.13,
+      "previous_close": 169.66,
+      "previous_date": "2026-12-28",
+      "change_pct": -0.31
+    },
+    {
+      "ticker": "XLK",
+      "description": "Technology (software, semiconductors, hardware)",
+      "close": 166.3,
+      "previous_close": 167.34,
+      "previous_date": "2026-12-28",
+      "change_pct": -0.62
+    },
+    {
+      "ticker": "XLRE",
+      "description": "Real estate (REITs)",
+      "close": 44.87,
+      "previous_close": 45.18,
+      "previous_date": "2026-12-28",
+      "change_pct": -0.69
+    },
+    {
+      "ticker": "XLC",
+      "description": "Communication services (internet platforms, media, telecom)",
+      "close": 116.02,
+      "previous_close": 117.0,
+      "previous_date": "2026-12-28",
+      "change_pct": -0.84
     }
   ],
   "commodities": [
@@ -136,226 +136,193 @@
       "name": "COMEX gold",
       "symbol": "GC=F",
       "unit": "USD/oz",
-      "close": 3532.3999,
-      "previous_close": 3564.2,
-      "previous_date": "2026-12-29",
-      "change_pct": -0.89
+      "close": 3564.2,
+      "previous_close": 3603.1001,
+      "previous_date": "2026-12-28",
+      "change_pct": -1.08
     },
     {
       "group": "Precious metals",
       "name": "COMEX silver",
       "symbol": "SI=F",
       "unit": "USD/oz",
-      "close": 40.57,
-      "previous_close": 41.133,
-      "previous_date": "2026-12-29",
-      "change_pct": -1.37
+      "close": 41.133,
+      "previous_close": 41.553,
+      "previous_date": "2026-12-28",
+      "change_pct": -1.01
     },
     {
       "group": "Precious metals",
       "name": "NYMEX platinum",
       "symbol": "PL=F",
       "unit": "USD/oz",
-      "close": 1373.8,
-      "previous_close": 1391.9,
-      "previous_date": "2026-12-29",
-      "change_pct": -1.3
+      "close": 1391.9,
+      "previous_close": 1367.5,
+      "previous_date": "2026-12-28",
+      "change_pct": 1.78
     },
     {
       "group": "Precious metals",
       "name": "NYMEX palladium",
       "symbol": "PA=F",
       "unit": "USD/oz",
-      "close": 894.5,
-      "previous_close": 913.0,
-      "previous_date": "2026-12-29",
-      "change_pct": -2.03
+      "close": 913.0,
+      "previous_close": 910.5,
+      "previous_date": "2026-12-28",
+      "change_pct": 0.27
     },
     {
       "group": "Base metals",
       "name": "COMEX copper",
       "symbol": "HG=F",
       "unit": "USD/lb",
-      "close": 5.482,
-      "previous_close": 5.378,
-      "previous_date": "2026-12-29",
-      "change_pct": 1.93
+      "close": 5.378,
+      "previous_close": 5.395,
+      "previous_date": "2026-12-28",
+      "change_pct": -0.32
     },
     {
       "group": "Base metals",
       "name": "COMEX aluminium",
       "symbol": "ALI=F",
       "unit": "USD/t",
-      "close": 2573.0,
-      "previous_close": 2670.0,
-      "previous_date": "2026-12-29",
-      "change_pct": -3.63
+      "close": 2670.0,
+      "previous_close": 2655.75,
+      "previous_date": "2026-12-28",
+      "change_pct": 0.54
+    },
+    {
+      "group": "Ferrous",
+      "name": "SGX/CME iron ore 62% Fe",
+      "symbol": "TIO=F",
+      "unit": "USD/t",
+      "close": 88.5,
+      "previous_close": 88.7,
+      "previous_date": "2026-12-28",
+      "change_pct": -0.23
     },
     {
       "group": "Ferrous",
       "name": "CME US Midwest HRC",
       "symbol": "HRC=F",
       "unit": "USD/short ton",
-      "close": 1488.0,
+      "close": 1421.0,
       "previous_close": 1421.0,
-      "previous_date": "2026-12-29",
-      "change_pct": 4.71
+      "previous_date": "2026-12-28",
+      "change_pct": 0.0
     },
     {
       "group": "Agriculture",
       "name": "CBOT wheat",
       "symbol": "ZW=F",
       "unit": "US cents/bu",
-      "close": 552.25,
-      "previous_close": 548.25,
-      "previous_date": "2026-12-29",
-      "change_pct": 0.73
+      "close": 548.25,
+      "previous_close": 538.0,
+      "previous_date": "2026-12-28",
+      "change_pct": 1.91
     },
     {
       "group": "Agriculture",
       "name": "CBOT corn",
       "symbol": "ZC=F",
       "unit": "US cents/bu",
-      "close": 443.75,
-      "previous_close": 445.75,
-      "previous_date": "2026-12-29",
-      "change_pct": -0.45
+      "close": 445.75,
+      "previous_close": 437.5,
+      "previous_date": "2026-12-28",
+      "change_pct": 1.89
     },
     {
       "group": "Agriculture",
       "name": "CBOT soybeans",
       "symbol": "ZS=F",
       "unit": "US cents/bu",
-      "close": 1260.0,
-      "previous_close": 1265.75,
-      "previous_date": "2026-12-29",
-      "change_pct": -0.45
+      "close": 1265.75,
+      "previous_close": 1256.75,
+      "previous_date": "2026-12-28",
+      "change_pct": 0.72
     },
     {
       "group": "Softs",
       "name": "ICE coffee",
       "symbol": "KC=F",
       "unit": "US cents/lb",
-      "close": 283.6,
-      "previous_close": 282.85,
-      "previous_date": "2026-12-29",
-      "change_pct": 0.27
+      "close": 282.85,
+      "previous_close": 287.8,
+      "previous_date": "2026-12-28",
+      "change_pct": -1.72
     },
     {
       "group": "Softs",
       "name": "ICE sugar",
       "symbol": "SB=F",
       "unit": "US cents/lb",
-      "close": 16.95,
-      "previous_close": 17.17,
-      "previous_date": "2026-12-29",
-      "change_pct": -1.28
+      "close": 17.17,
+      "previous_close": 17.09,
+      "previous_date": "2026-12-28",
+      "change_pct": 0.47
+    },
+    {
+      "group": "Softs",
+      "name": "ICE cotton",
+      "symbol": "CT=F",
+      "unit": "US cents/lb",
+      "close": 83.03,
+      "previous_close": 84.19,
+      "previous_date": "2026-12-28",
+      "change_pct": -1.38
     },
     {
       "group": "Softs",
       "name": "ICE orange juice",
       "symbol": "OJ=F",
       "unit": "US cents/lb",
-      "close": 128.05,
-      "previous_close": 135.3,
-      "previous_date": "2026-12-29",
-      "change_pct": -5.36
+      "close": 135.3,
+      "previous_close": 129.75,
+      "previous_date": "2026-12-28",
+      "change_pct": 4.28
     },
     {
       "group": "Energy",
       "name": "NYMEX WTI",
       "symbol": "CL=F",
       "unit": "USD/bbl",
-      "close": 77.07,
-      "previous_close": 78.93,
-      "previous_date": "2026-12-29",
-      "change_pct": -2.36
+      "close": 78.93,
+      "previous_close": 79.89,
+      "previous_date": "2026-12-28",
+      "change_pct": -1.2
     },
     {
       "group": "Energy",
       "name": "ICE Brent",
       "symbol": "BZ=F",
       "unit": "USD/bbl",
-      "close": 85.44,
-      "previous_close": 89.37,
-      "previous_date": "2026-12-29",
-      "change_pct": -4.4
+      "close": 89.37,
+      "previous_close": 90.15,
+      "previous_date": "2026-12-28",
+      "change_pct": -0.87
     },
     {
       "group": "Energy",
       "name": "NYMEX natural gas",
       "symbol": "NG=F",
       "unit": "USD/MMBtu",
-      "close": 2.763,
-      "previous_close": 3.08,
-      "previous_date": "2026-12-29",
-      "change_pct": -10.29
+      "close": 3.08,
+      "previous_close": 2.987,
+      "previous_date": "2026-12-28",
+      "change_pct": 3.11
     }
   ],
   "commodity_note": "Close is Yahoo's latest price when this file was generated, which can differ from the official settlement. Treat as indicative: use reported settlements where available. Thin contracts can be stale.",
   "missing_symbols": [
-    "SGX/CME iron ore 62% Fe",
-    "ICE cocoa",
-    "ICE cotton"
+    "ICE cocoa"
   ],
   "movers": {
     "universe_size": 518,
-    "priced": 517,
-    "missing_tickers": [
-      "AVY"
-    ],
-    "advancers": 68,
-    "decliners": 448,
+    "priced": 518,
+    "missing_tickers": [],
+    "advancers": 210,
+    "decliners": 304,
     "gainers": [
-      {
-        "ticker": "OKTA",
-        "company": "Okta, Inc.",
-        "sector": "Information Technology",
-        "industry": "Application Software",
-        "indices": [
-          "S&P 500"
-        ],
-        "change_pct": 4.76,
-        "close": 254.05,
-        "needs_check": false
-      },
-      {
-        "ticker": "GEN",
-        "company": "Gen Digital",
-        "sector": "Information Technology",
-        "industry": "Systems Software",
-        "indices": [
-          "S&P 500"
-        ],
-        "change_pct": 4.59,
-        "close": 34.86,
-        "needs_check": false
-      },
-      {
-        "ticker": "ABT",
-        "company": "Abbott Laboratories",
-        "sector": "Health Care",
-        "industry": "Health Care Equipment",
-        "indices": [
-          "S&P 500"
-        ],
-        "change_pct": 4.17,
-        "close": 111.44,
-        "needs_check": false
-      },
-      {
-        "ticker": "DDOG",
-        "company": "Datadog",
-        "sector": "Information Technology",
-        "industry": "Application Software",
-        "indices": [
-          "S&P 500",
-          "Nasdaq 100"
-        ],
-        "change_pct": 3.79,
-        "close": 202.44,
-        "needs_check": false
-      },
       {
         "ticker": "MRNA",
         "company": "Moderna",
@@ -365,113 +332,163 @@
           "S&P 500",
           "Nasdaq 100"
         ],
-        "change_pct": 3.54,
-        "close": 259.88,
-        "needs_check": false
-      }
-    ],
-    "losers": [
-      {
-        "ticker": "SKYD",
-        "company": "Skydance",
-        "sector": "Communication Services",
-        "industry": "Movies & Entertainment",
-        "indices": [
-          "S&P 500"
-        ],
-        "change_pct": -6.34,
-        "close": 8.13,
+        "change_pct": 6.89,
+        "close": 251.0,
         "needs_check": false
       },
       {
-        "ticker": "LEN",
-        "company": "Lennar",
-        "sector": "Consumer Discretionary",
-        "industry": "Homebuilding",
-        "indices": [
-          "S&P 500"
-        ],
-        "change_pct": -4.2,
-        "close": 60.63,
-        "needs_check": false
-      },
-      {
-        "ticker": "RKT",
-        "company": "Rocket Companies",
-        "sector": "Financials",
-        "industry": "Commercial & Residential Mortgage Finance",
-        "indices": [
-          "S&P 500"
-        ],
-        "change_pct": -4.01,
-        "close": 14.61,
-        "needs_check": false
-      },
-      {
-        "ticker": "FIS",
-        "company": "Fidelity National Information Services",
-        "sector": "Financials",
-        "industry": "Transaction & Payment Processing Services",
-        "indices": [
-          "S&P 500"
-        ],
-        "change_pct": -3.97,
-        "close": 23.96,
-        "needs_check": false
-      },
-      {
-        "ticker": "FICO",
-        "company": "Fair Isaac",
+        "ticker": "OKTA",
+        "company": "Okta, Inc.",
         "sector": "Information Technology",
         "industry": "Application Software",
         "indices": [
           "S&P 500"
         ],
-        "change_pct": -3.97,
-        "close": 604.73,
+        "change_pct": 4.99,
+        "close": 242.5,
+        "needs_check": false
+      },
+      {
+        "ticker": "AKAM",
+        "company": "Akamai Technologies",
+        "sector": "Information Technology",
+        "industry": "Internet Services & Infrastructure",
+        "indices": [
+          "S&P 500"
+        ],
+        "change_pct": 4.02,
+        "close": 122.0,
+        "needs_check": false
+      },
+      {
+        "ticker": "VLO",
+        "company": "Valero Energy",
+        "sector": "Energy",
+        "industry": "Oil & Gas Refining & Marketing",
+        "indices": [
+          "S&P 500"
+        ],
+        "change_pct": 3.18,
+        "close": 377.71,
+        "needs_check": false
+      },
+      {
+        "ticker": "PSX",
+        "company": "Phillips 66",
+        "sector": "Energy",
+        "industry": "Oil & Gas Refining & Marketing",
+        "indices": [
+          "S&P 500"
+        ],
+        "change_pct": 3.11,
+        "close": 261.85,
+        "needs_check": false
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "ALAB",
+        "company": "Astera Labs",
+        "sector": "Technology",
+        "industry": "Semiconductors",
+        "indices": [
+          "Nasdaq 100"
+        ],
+        "change_pct": -5.31,
+        "close": 197.75,
+        "needs_check": false
+      },
+      {
+        "ticker": "MU",
+        "company": "Micron Technology",
+        "sector": "Information Technology",
+        "industry": "Semiconductors",
+        "indices": [
+          "S&P 500",
+          "Nasdaq 100"
+        ],
+        "change_pct": -4.54,
+        "close": 712.35,
+        "needs_check": false
+      },
+      {
+        "ticker": "RDDT",
+        "company": "Reddit",
+        "sector": "Communication Services",
+        "industry": "Interactive Media & Services",
+        "indices": [
+          "S&P 500"
+        ],
+        "change_pct": -3.93,
+        "close": 107.67,
+        "needs_check": false
+      },
+      {
+        "ticker": "ARM",
+        "company": "Arm Holdings",
+        "sector": "Technology",
+        "industry": "Semiconductors",
+        "indices": [
+          "Nasdaq 100"
+        ],
+        "change_pct": -3.92,
+        "close": 179.79,
+        "needs_check": false
+      },
+      {
+        "ticker": "TER",
+        "company": "Teradyne",
+        "sector": "Information Technology",
+        "industry": "Semiconductor Materials & Equipment",
+        "indices": [
+          "S&P 500",
+          "Nasdaq 100"
+        ],
+        "change_pct": -3.4,
+        "close": 220.31,
         "needs_check": false
       }
     ]
   },
   "treasury": {
     "source": "US Treasury daily par yield curve",
-    "as_of": "2026-12-30",
-    "previous_date": "2026-12-29",
+    "as_of": "2026-12-29",
+    "previous_date": "2026-12-28",
     "matches_session": true,
     "yields": {
       "3-month": {
-        "yield_pct": 4.46,
-        "change_bp": -1
+        "yield_pct": 4.47,
+        "change_bp": -3
       },
       "2-year": {
-        "yield_pct": 4.83,
-        "change_bp": -2
+        "yield_pct": 4.85,
+        "change_bp": 0
       },
       "5-year": {
-        "yield_pct": 4.87,
-        "change_bp": -2
+        "yield_pct": 4.89,
+        "change_bp": 2
       },
       "7-year": {
-        "yield_pct": 4.95,
-        "change_bp": -2
+        "yield_pct": 4.97,
+        "change_bp": 3
       },
       "10-year": {
-        "yield_pct": 5.06,
-        "change_bp": -1
+        "yield_pct": 5.07,
+        "change_bp": 3
       },
       "30-year": {
-        "yield_pct": 5.47,
-        "change_bp": 1
+        "yield_pct": 5.46,
+        "change_bp": 2
       }
     },
     "missing_tenors": [],
     "2s10s": {
-      "spread_bp": 23,
-      "change_bp": 1
+      "spread_bp": 22,
+      "change_bp": 3
     },
     "5s30s": {
-      "spread_bp": 60,
-      "change_bp": 3
+      "spread_bp": 57,
+      "change_bp": 0
     }
   },
   "errors": {}
