@@ -1,6 +1,6 @@
 {
   "session_date": "2026-12-31",
-  "generated_at_utc": "2026-12-31T22:15:44+00:00",
+  "generated_at_utc": "2027-01-01T02:44:48+00:00",
   "price_source": "Yahoo Finance via yfinance (unofficial; unadjusted closes)",
   "equities": {
     "SPY": {
@@ -166,10 +166,10 @@
       "name": "NYMEX palladium",
       "symbol": "PA=F",
       "unit": "USD/oz",
-      "close": 949.5,
+      "close": 951.5,
       "previous_close": 885.3,
       "previous_date": "2026-12-30",
-      "change_pct": 7.25
+      "change_pct": 7.48
     },
     {
       "group": "Base metals",
@@ -190,6 +190,16 @@
       "previous_close": 2631.25,
       "previous_date": "2026-12-30",
       "change_pct": -3.17
+    },
+    {
+      "group": "Ferrous",
+      "name": "SGX/CME iron ore 62% Fe",
+      "symbol": "TIO=F",
+      "unit": "USD/t",
+      "close": 88.11,
+      "previous_close": 88.3,
+      "previous_date": "2026-12-30",
+      "change_pct": -0.22
     },
     {
       "group": "Ferrous",
@@ -253,6 +263,16 @@
     },
     {
       "group": "Softs",
+      "name": "ICE cotton",
+      "symbol": "CT=F",
+      "unit": "US cents/lb",
+      "close": 84.32,
+      "previous_close": 84.51,
+      "previous_date": "2026-12-30",
+      "change_pct": -0.22
+    },
+    {
+      "group": "Softs",
       "name": "ICE orange juice",
       "symbol": "OJ=F",
       "unit": "US cents/lb",
@@ -276,27 +296,25 @@
       "name": "ICE Brent",
       "symbol": "BZ=F",
       "unit": "USD/bbl",
-      "close": 90.16,
+      "close": 90.26,
       "previous_close": 87.03,
       "previous_date": "2026-12-30",
-      "change_pct": 3.6
+      "change_pct": 3.71
     },
     {
       "group": "Energy",
       "name": "NYMEX natural gas",
       "symbol": "NG=F",
       "unit": "USD/MMBtu",
-      "close": 2.698,
+      "close": 2.697,
       "previous_close": 2.748,
       "previous_date": "2026-12-30",
-      "change_pct": -1.82
+      "change_pct": -1.86
     }
   ],
   "commodity_note": "Close is Yahoo's latest price when this file was generated, which can differ from the official settlement. Treat as indicative: use reported settlements where available. Thin contracts can be stale.",
   "missing_symbols": [
-    "SGX/CME iron ore 62% Fe",
-    "ICE cocoa",
-    "ICE cotton"
+    "ICE cocoa"
   ],
   "movers": {
     "universe_size": 518,
